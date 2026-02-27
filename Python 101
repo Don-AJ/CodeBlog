@@ -1,0 +1,352 @@
+#name = input ('What is your name?')
+#print ('hellloooo ' + name)
+
+#Fundamenal Data Types
+#int, float, bool, str, list, tuple, set, dict
+
+#classes -> custom types
+#specialised Data Types
+# print(type(2 + 4))
+# print(type(2 - 4))
+# print(type(2 * 4))
+# print(type(2 / 4))  #0.5
+
+# print(2 ** 3)
+# print(5 // 4)
+# print (6 % 4)
+
+#math functions (actions-functions)
+# print (round (3.9))
+# print (abs(-20))
+
+#developer fundamentals
+#operator precedence
+#print ((20 - 3)  + 2 ** 2)
+#BODMAS
+#complex , bin
+# print (bin (5))
+# print(int('0b101', 2))
+
+#variables
+#user = 190 #binding
+
+# iq = 190
+# user_age = iq/4
+# a = user_age + 5
+# print (a)
+
+# user_iq = 190
+# print(user_iq)
+
+#constants
+#PI = 3.14
+
+# a,b,c = 1,2,3,
+# print (a)
+# print (b)
+# print (c)
+
+#Expressions vs Statements
+# iq = 100
+# user_age = iq / 5
+# print (type(user_age))
+
+#augmented assignment operator
+# some_value = 5
+# some_value *= 2
+# print (some_value)
+
+#strings
+# print(type("hi hello there 2"))
+# username = 'supercoder'
+# password = 'supersecret'
+# long_string = '''
+# WOW
+# O O
+# ---
+# '''
+
+#print(long_string)
+
+# first_name = 'Ayobami'
+# last_name = 'Sodimu'
+# full_name = first_name + ' ' + last_name
+# print(full_name)
+
+#string concatenation
+# print('hello' +' Ayobami')
+
+# print(type(int(str(100))))
+
+# a = str(100)
+# b = int(a)
+# c =type (b)
+
+#print(c) #type conversion
+
+#print(type(int(str(100))))
+
+#Escape sequence
+# weather = "\t It\'s \"kind of\" sunny \n hope you have a good day!"
+
+# print(weather)
+
+#formatted strings
+# name = 'Johnny'
+# age = 55
+
+# # print('hi ' + name + '. You are ' + str(age) + ' years old')
+
+# print(f'hi {name}. You are {age} years old')
+
+# print((5 + 4) * 10 / 2)
+
+# name = 'Ayobami'
+# age = 23
+
+# print(f'hi {name}. You are {age} years old.')
+
+# selfish = '01234567'
+#         #  01234567
+
+#[start:stop:stepover]
+# print(selfish[::-2])
+
+# Built in functions + methods
+
+# greet = 'hellloooo'
+# print(greet[0:len(greet )])
+
+# quote = 'to be or not to be'
+# quote2 = (quote.replace('be', 'Don'))
+# print(quote2)
+
+# print(quote) #strings are immutable
+
+#booleans
+# name = 'Ayobami'
+# is_cool = False
+
+# is_cool = True
+# print(bool(True))
+
+# name = 'Ayobami Sodimu'
+# age = 29
+# relationship_status = 'single'
+
+# relationship_status = 'it\'s complicated'
+
+# print(relationship_status)
+
+# birth_year = input('what year were you born?')
+# # print(type(birth_year))
+
+# age = 2025 - int(birth_year)
+
+# print(f'your age is: {age}')
+
+# name = 'Ayobami'
+# password = 'donatus'
+
+# new_password = len(password)
+
+# print(f'{name}. Your password is  {new_password} letters long.')
+
+# username = input('what is your username?')
+# password = input('what is your password?')
+
+# password_length = len(password)
+# hidden_password = '*' * password_length
+
+# print(f'{username}, your password, {hidden_password} is {len(password)} letters long')
+# greet = 'hellloooo'
+# print(greet[0:len(greet)])
+
+# quote = 'to be or not to be'
+# quote2 = quote.replace('be', 'me' )
+# #print(quote.upper())
+
+# print(quote.replace('be', 'me' ))
+
+# print(quote)
+# print(quote2)
+
+# name = 'Ayobami'
+# is_cool = False
+
+# is_cool = True
+
+# print(bool(0))
+
+# name = 'Ayobami'
+# age = 28
+# relationship_status = 'single'
+
+# relationship_status = 'it\'s complicated'
+# print(relationship_status)
+
+# birth_year = input('what year were you born?')
+# age = 2025 - int(birth_year)
+
+# print(f'your age is: {age}')
+
+# username = input('what is your username?')
+# password = input ('what is your password?')
+
+# password_length = len(password)
+# hidden_password = '*' * password_length
+
+# print(f'{username}, your password, {hidden_password}, is {len(password)} letters long')
+
+# li = [1,2,3,4,5]
+# li2 = ['a', 'b', 'c']
+# li3 = [1,2.5, 'a', True]
+
+#list slicing
+# amazon_cart = [
+#   'ipad',
+#   'phone',
+#   'toys',
+#   'grapes']
+
+# amazon_cart [0] = 'laptop'
+# new_cart = amazon_cart[0:3]
+# print(new_cart)
+# print(amazon_cart)
+
+#matrix
+# matrix = [
+#   [1,2,3],
+#   [2,4,6],
+#   [7,8,9],
+# ]
+
+# print(matrix [2] [2])
+
+#basket = ['a', 'x', 'b', 'c', 'd', 'e', 'd']
+# # print(len(basket))
+
+# #adding
+
+# new_list = basket.extend([100])
+# print(basket)
+# print(new_list)
+
+#removing
+# new_list = basket.clear()
+# #basket.pop(0)
+# print(basket)
+
+# print(basket.count('d'))
+#basket.sort( )
+
+# print(sorted(basket))
+# print(basket)
+
+# basket = ['a', 'x', 'b', 'c', 'd', 'e', 'd']
+# basket.sort()
+# basket.reverse()
+# print(basket[::-1])
+
+# print(list(range(0,)))
+
+#sentence = ' '
+# new_sentence = ' '.join(['hi', 'my', 'name', 'is', 'JOJO'])
+# print(new_sentence)
+
+#list unpacking
+# a,b,c, *other, d = [1,2,3,4,5,6,7,8,9]
+
+# print(a)
+# print(b)
+# print(c)
+# print(other)
+# print(d)
+
+#none
+# weapons = None
+# print(weapons)
+
+#fix this code so that it prints a sorted list of all of our friends (alphabetical). Scroll to see answer
+#friends = ['Simon', 'Patty', 'Joy', 'Carrie', 'Amira', 'Chu']
+
+#new_friend = ['Stanley']
+#friends.sort()
+#new_friends = friends.extend(['Stanley'])
+#print(sorted(friends))
+
+#Dictionary
+# my_list = [
+#   {
+#   'a': [1,2,3],
+#   'b': 'hello',
+#   'x': True
+#   },
+
+#   {
+#   'a': [4,5,6],
+#   'b': 'hello',
+#   'x': True
+# }
+# ]
+# print(my_list [1] ['a'] [2])
+
+#Dictionary Methods
+# user = {
+#   'basket': [1,2,3],
+#   'greet': 'hello',
+#   'age': 20
+# }
+
+# user2 = user.copy()
+# print(user.clear())
+# print(user2)
+
+# user = {
+#   'age': 20,
+#   'username': 'Ayobami',
+#   'weapons': ['ak47'],
+#   'is_active': True,
+#   'clan': 'Gojo'
+#   }
+
+# print(user.keys())
+# user['weapons'] = 'ak47', 'm416'
+# print(user)
+
+# user.update({'is_banned': False })
+
+# print(user)
+
+# my_set = {1,2,3, 4, 5, 5}
+# your_set = {4, 5, 6, 7, 8, 9, 10}
+
+# print(my_set.difference(your_set))
+# # # print(my_set.discard(5))
+# # print(my_set)
+
+# # print(my_set.difference_update(your_set))
+# # print(my_set)
+
+# #discard()
+# #difference_update()
+
+# #print(my_set & your_set)
+
+# #print(my_set.isdisjoint(your_set))
+
+# print(my_set.issubset(your_set))
+# print(your_set.issuperset(my_set))
+# #print(my_set | your_set)
+
+is_old = True
+is_licenced = False
+
+if is_old and is_licenced:
+  print('you are old enough to       drive!')
+
+
+else:
+  print('you are not of age!')
+
+print('okok')
